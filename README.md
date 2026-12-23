@@ -2,6 +2,8 @@
 
 > **안내:** 본 저장소는 **DocuPilot**의 주요 기능과 실행 화면을 소개하기 위한 **쇼케이스(Showcase) 저장소**입니다. 실제 전체 코드는 별도의 비공개 저장소에서 관리하고 있습니다.
 
+<img width="480" alt="DocuPilot" src="docs/03_docupilot_word_ppt_ai_animated.gif" />
+
 참고자료(PDF, Word, PPT, TXT, MD, CSV)를 자동으로 읽고, 원하는 페르소나 규칙 또는 기존 양식(`.docx`, `.pptx`)에 맞춰 편집 가능한 Word/PowerPoint 문서를 생성해 주는 데스크톱 프로그램입니다.
 
 ![DocuPilot 실행 화면](docs/screenshot.png)
