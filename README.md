@@ -83,3 +83,11 @@ python build_exe.py
 - **최초 실행 시 로딩 시간**: 단일 `.exe` 파일은 실행 시 임시 폴더에 압축을 풀기 때문에 첫 실행에 3~5초 정도 걸릴 수 있습니다.
 - **설정 파일 저장 위치**: 사용자 설정(`config.json`)은 OS 앱데이터 폴더(`%APPDATA%\DocuPilot\config.json`)에 자동 저장됩니다.
 - **Ollama 사용 시**: `로컬 AI (Ollama)` 모드를 사용하려면 PC에 [Ollama](https://ollama.com)가 설치·실행 중이어야 하며, 예: `ollama pull qwen2.5`로 모델이 미리 다운로드되어 있어야 합니다.
+
+---
+
+## 라이선스 (License)
+
+Copyright © 2026 **och7905**. All Rights Reserved.
+
+본 저장소의 모든 문서·미디어 자료 및 Releases를 통해 배포되는 실행 파일(`DocuPilot.exe`)의 저작권은 **och7905**에게 있으며, 사전 서면 허가 없는 무단 복제·수정·역설계·재배포 및 상업적 이용을 금지합니다. 자세한 내용은 [LICENSE](LICENSE) 파일을 참고해 주세요.
